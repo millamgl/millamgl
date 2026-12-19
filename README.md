@@ -16,3 +16,6 @@
     <img src="https://img.shields.io/badge/License-MIT-ff69b4.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white" />
   </a>
 </p>
+<a href="https://www.linkedin.com/in/millamgl/" target="_blank">
+  <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" />
+</a>
